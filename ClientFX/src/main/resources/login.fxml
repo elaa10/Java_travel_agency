@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="168.0" prefWidth="242.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="ro.mpp2025.client.controller.LoginController">
+    <children>
+        <TextField fx:id="usernameField" layoutX="50.0" layoutY="38.0" promptText="Username" />
+        <PasswordField fx:id="passwordField" layoutX="50.0" layoutY="82.0" promptText="Password" />
+        <Button layoutX="102.0" layoutY="128.0" onAction="#handleLogin" text="Login" />
+    </children>
+</AnchorPane>

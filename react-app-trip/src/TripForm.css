@@ -1,0 +1,51 @@
+form {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+    font-weight: 500;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="datetime-local"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: -5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+form input:focus {
+    border-color: #556b2f;
+    outline: none;
+}
+
+form input[type="submit"] {
+    margin-top: 0.8rem;
+    background-color: #556b2f;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #a9a9a9;
+}

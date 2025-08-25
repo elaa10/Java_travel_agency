@@ -1,0 +1,41 @@
+.login-form {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    max-width: 400px;
+    margin: 4rem auto 2rem;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.login-form input:focus {
+    border-color: #556b2f;
+    outline: none;
+}
+
+.login-form button[type="submit"] {
+    width: 100%;
+    background-color: #556b2f;
+    color: white;
+    border: none;
+    padding: 0.6rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: #a9a9a9;
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="465.0" prefWidth="895.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ro.mpp2025.client.controller.TripController">
+    <children>
+        <!-- Căutare -->
+        <Label layoutX="50.0" layoutY="20.0" text="Enter Tourist Attraction:" />
+        <TextField fx:id="txtTouristAttraction" layoutX="200.0" layoutY="20.0" />
+
+        <Label layoutX="50.0" layoutY="60.0" text="Start Hour:" />
+        <TextField fx:id="txtStartHour" layoutX="200.0" layoutY="60.0" />
+
+        <Label layoutX="50.0" layoutY="100.0" text="End Hour:" />
+        <TextField fx:id="txtEndHour" layoutX="200.0" layoutY="100.0" />
+
+        <Label layoutX="50.0" layoutY="140.0" text="Select Date:" />
+        <DatePicker fx:id="datePicker" layoutX="200.0" layoutY="140.0" />
+
+        <!-- Tabel pentru rezultatele căutării -->
+        <TableView fx:id="searchResultsTable" layoutX="385.0" layoutY="10.0" prefHeight="220.0" prefWidth="525.0">
+            <columns>
+                <TableColumn fx:id="searchTouristAttractionColumn" prefWidth="132.79995727539062" text="Tourist Attraction" />
+                <TableColumn fx:id="searchTransportCompanyColumn" prefWidth="124.0" text="Transport Company" />
+                <TableColumn fx:id="searchDepartureTimeColumn" prefWidth="102.0" text="Departure Time" />
+                <TableColumn fx:id="searchPriceColumn" prefWidth="45.0" text="Price" />
+                <TableColumn fx:id="searchAvailableSeatsColumn" prefWidth="122.199951171875" text="Available Seats" />
+            </columns>
+        </TableView>
+
+        <!-- Buton de cautare -->
+        <Button layoutX="200.0" layoutY="180.0" onAction="#searchTrips" text="Search Trips" />
+
+        <!-- Tabel pentru rezultate -->
+        <TableView fx:id="tripsTable" layoutX="385.0" layoutY="243.0" prefHeight="208.0" prefWidth="526.0">
+            <columns>
+                <TableColumn fx:id="touristAttractionColumn" prefWidth="137.99996948242188" text="Tourist Attraction" />
+                <TableColumn fx:id="transportCompanyColumn" minWidth="0.0" prefWidth="120.39996337890625" text="Transport Company" />
+                <TableColumn fx:id="departureTimeColumn" prefWidth="102.79998779296875" text="Departure Time" />
+                <TableColumn fx:id="priceColumn" minWidth="8.0" prefWidth="53.00006103515625" text="Price" />
+                <TableColumn fx:id="availableSeatsColumn" prefWidth="114.4000244140625" text="Available Seats" />
+            </columns>
+        </TableView>
+
+        <!-- Campuri pentru rezervare -->
+        <Label layoutX="50.0" layoutY="251.0" text="Client Name:" />
+        <TextField fx:id="clientNameField" layoutX="176.0" layoutY="247.0" />
+
+        <Label layoutX="49.0" layoutY="287.0" text="Client Phone:" />
+        <TextField fx:id="clientPhoneField" layoutX="176.0" layoutY="283.0" />
+
+        <Label layoutX="49.0" layoutY="324.0" text="Number of Tickets:" />
+        <TextField fx:id="ticketCountField" layoutX="176.0" layoutY="320.0" />
+
+        <!-- Buton pentru rezervare-->
+        <Button layoutX="211.0" layoutY="359.0" onAction="#makeReservation" text="Reserve" />
+        <Button layoutX="22.0" layoutY="400.0" onAction="#logout" text="Logout" />
+    </children>
+</AnchorPane>

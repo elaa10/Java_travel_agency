@@ -1,0 +1,853 @@
+15 Apr 2025 03:57:19,120 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 03:57:37,709 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 03:57:37,715 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@7ba0e94d'}
+15 Apr 2025 03:57:37,954 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 03:57:37,954 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 03:57:37,955 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 03:57:38,085 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 03:57:39,000 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 03:57:39,000 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 03:57:39,001 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 164 getAllTrips - Error getting trips[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]
+15 Apr 2025 03:57:45,563 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 03:57:45,570 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 03:57:45,571 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 03:57:45,573 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 03:57:45,573 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 03:57:45,574 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 03:59:50,068 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 04:00:00,888 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:00:00,897 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@26ce2183'}
+15 Apr 2025 04:00:01,096 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:00:01,097 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:00:01,097 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 04:00:16,559 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:00:16,595 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:00:16,595 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:00:16,595 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 164 getAllTrips - Error getting trips[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]
+15 Apr 2025 04:02:31,832 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 04:02:40,039 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:02:40,049 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@55f53851'}
+15 Apr 2025 04:02:40,241 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:02:40,242 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:02:40,242 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 04:02:40,372 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:02:41,286 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:02:41,287 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:02:41,287 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:02:57,106 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.Object;@4acbb517'}
+15 Apr 2025 04:03:45,915 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 04:03:55,282 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:03:55,290 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@55f53851'}
+15 Apr 2025 04:03:55,492 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:03:55,493 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 04:03:55,493 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 04:03:55,618 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:03:56,533 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:03:56,533 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:03:56,533 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:04:05,512 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 04:04:12,892 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:04:12,903 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@55f53851'}
+15 Apr 2025 04:04:12,908 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 04:04:12,909 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 04:04:12,909 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 136 login - Error logging inUser already logged in.
+15 Apr 2025 04:04:12,910 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 04:04:12,912 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 04:04:25,996 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:04:25,997 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@2e02b9e3'}
+15 Apr 2025 04:04:26,003 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 04:04:26,003 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 04:04:26,004 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 136 login - Error logging inUser already logged in.
+15 Apr 2025 04:04:26,004 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 04:04:26,004 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 04:04:36,737 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 04:04:36,739 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@22a0da07'}
+15 Apr 2025 04:04:36,746 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='toda.ema'}
+15 Apr 2025 04:04:36,747 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+15 Apr 2025 04:04:36,748 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 04:04:36,872 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:04:37,761 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:04:37,762 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 74 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:04:37,762 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:05:40,917 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@39a740e2'}
+15 Apr 2025 04:05:40,972 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Josephine,0754567234,3,1'}
+15 Apr 2025 04:05:40,973 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Josephine,0754567234,3,1
+15 Apr 2025 04:05:40,974 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:05:40,974 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Josephine,0754567234,3,1'}
+15 Apr 2025 04:05:40,975 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Josephine,0754567234,3,1
+15 Apr 2025 04:05:40,978 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 04:05:40,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 04:05:40,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 04:05:40,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:40,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:05:40,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:40,981 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:05:41,998 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:41,999 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:41,999 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:05:42,056 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 04:05:43,017 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:43,018 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 04:05:43,018 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 04:05:53,116 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='toda.ema'}
+15 Apr 2025 04:05:53,121 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 04:05:53,122 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 04:05:53,122 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 04:05:53,122 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 04:05:53,122 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 04:05:54,149 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 04:05:54,153 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 04:05:54,154 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 04:05:54,155 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 04:05:54,156 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 04:05:54,156 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:41:32,317 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:41:40,376 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:41:40,388 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@55f53851'}
+15 Apr 2025 05:41:40,587 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:41:40,588 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:41:40,588 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:41:40,709 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:41:41,623 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 05:41:41,624 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 67 2]'}
+15 Apr 2025 05:41:41,624 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:41:54,706 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@70cfc251'}
+15 Apr 2025 05:41:54,739 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='ale,345678,2,2'}
+15 Apr 2025 05:41:54,739 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made ale,345678,2,2
+15 Apr 2025 05:41:54,740 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:41:54,740 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:41:54,740 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 05:41:54,741 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:41:55,748 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:41:55,749 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:41:55,750 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:41:55,810 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:41:56,768 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:41:56,768 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:41:56,769 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:41:58,682 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 05:41:58,685 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:41:58,686 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:41:58,687 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:41:58,688 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:41:58,689 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:44:42,825 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:44:50,367 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:44:50,375 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@557be643'}
+15 Apr 2025 05:44:50,550 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:44:50,550 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:44:50,551 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:44:50,684 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:44:51,579 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:44:51,579 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:44:51,579 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:45:12,335 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@58659d8c'}
+15 Apr 2025 05:45:12,342 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1]'}
+15 Apr 2025 05:45:12,342 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1]'}
+15 Apr 2025 05:45:12,343 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 05:45:17,499 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 05:45:17,503 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:45:17,504 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:45:17,505 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:45:17,505 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:45:17,506 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:48:31,124 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:48:38,349 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:48:38,357 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@1437d0f6'}
+15 Apr 2025 05:48:38,632 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:48:38,632 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:48:38,633 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:48:38,771 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:48:39,676 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 80 4]'}
+15 Apr 2025 05:48:39,677 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 80 4]'}
+15 Apr 2025 05:48:39,677 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:49:06,063 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@5dfd0bc7'}
+15 Apr 2025 05:49:06,073 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[]'}
+15 Apr 2025 05:49:06,073 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[]'}
+15 Apr 2025 05:49:06,073 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 05:49:26,716 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@63411d5a'}
+15 Apr 2025 05:49:26,724 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3]'}
+15 Apr 2025 05:49:26,724 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3]'}
+15 Apr 2025 05:49:26,724 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 05:49:40,039 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@75e648a7'}
+15 Apr 2025 05:49:40,094 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='aa,3456789,2,4'}
+15 Apr 2025 05:49:40,095 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made aa,3456789,2,4
+15 Apr 2025 05:49:40,096 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:49:40,097 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:49:40,097 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 05:49:40,097 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:49:41,111 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:41,112 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:41,112 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:49:41,152 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:49:42,129 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:42,130 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 100 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:42,130 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:49:44,295 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@32fd646c'}
+15 Apr 2025 05:49:44,354 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='aa,3456789,2,3'}
+15 Apr 2025 05:49:44,354 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made aa,3456789,2,3
+15 Apr 2025 05:49:44,355 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:49:44,355 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:49:44,356 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 05:49:44,356 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:49:45,371 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:45,371 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:45,371 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:49:45,394 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:49:46,383 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:46,384 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:49:46,384 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:49:49,937 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@783fd5e2'}
+15 Apr 2025 05:49:49,945 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3]'}
+15 Apr 2025 05:49:49,946 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3]'}
+15 Apr 2025 05:49:49,946 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 05:49:54,606 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 05:49:54,612 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:49:54,613 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:49:54,614 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:49:54,615 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:49:54,615 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:51:53,972 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:52:01,733 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:52:01,740 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@61dd9a7c'}
+15 Apr 2025 05:52:01,957 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:52:01,958 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:52:01,958 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:52:02,098 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:52:02,993 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:02,994 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:02,994 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:52:15,613 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:52:22,246 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:52:22,254 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@61dd9a7c'}
+15 Apr 2025 05:52:22,258 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 05:52:22,259 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='ERROR', data='User already logged in.'}
+15 Apr 2025 05:52:22,259 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 136 login - Error logging inUser already logged in.
+15 Apr 2025 05:52:22,260 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:52:22,260 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:52:31,058 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:52:31,059 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@3506b9f8'}
+15 Apr 2025 05:52:31,065 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='toda.ema'}
+15 Apr 2025 05:52:31,066 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+15 Apr 2025 05:52:31,066 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:52:31,254 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:52:32,087 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:32,087 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:32,088 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:52:43,145 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:52:51,597 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:52:51,604 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@d609c26'}
+15 Apr 2025 05:52:51,610 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='lupu.antoneta'}
+15 Apr 2025 05:52:51,610 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='lupu.antoneta'}
+15 Apr 2025 05:52:51,611 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:52:51,757 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:52:52,633 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:52,634 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 98 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:52:52,634 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:53:06,448 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@32877116'}
+15 Apr 2025 05:53:06,516 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Mirabela,07454746943,3,3'}
+15 Apr 2025 05:53:06,516 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Mirabela,07454746943,3,3
+15 Apr 2025 05:53:06,519 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:53:06,519 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:53:06,519 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 05:53:06,520 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:53:06,520 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Mirabela,07454746943,3,3'}
+15 Apr 2025 05:53:06,521 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Mirabela,07454746943,3,3
+15 Apr 2025 05:53:06,522 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:53:06,522 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Mirabela,07454746943,3,3'}
+15 Apr 2025 05:53:06,523 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Mirabela,07454746943,3,3
+15 Apr 2025 05:53:06,525 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:53:06,526 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:06,527 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:06,527 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:53:06,529 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:06,529 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:06,529 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:53:07,532 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:07,533 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:07,533 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:53:07,588 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:53:08,550 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:08,551 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:53:08,551 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:53:17,591 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='lupu.antoneta'}
+15 Apr 2025 05:53:17,593 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:53:17,594 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:53:17,595 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:53:17,595 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:53:17,596 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:53:23,498 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 05:53:23,501 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:53:23,501 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:53:23,502 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:53:23,503 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:53:23,503 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:55:35,837 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:55:44,084 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:55:44,095 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@d609c26'}
+15 Apr 2025 05:55:44,287 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='tapuc.delia'}
+15 Apr 2025 05:55:44,287 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='tapuc.delia'}
+15 Apr 2025 05:55:44,287 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:55:44,441 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:55:45,324 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:55:45,325 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:55:45,325 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:56:01,702 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@7b98a8b'}
+15 Apr 2025 05:56:01,710 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:56:01,710 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 05:56:01,712 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 05:56:12,036 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 05:56:20,101 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 05:56:20,109 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@61dd9a7c'}
+15 Apr 2025 05:56:20,115 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:56:20,116 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 05:56:20,116 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 05:56:20,270 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:56:21,136 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:21,137 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 71 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:21,137 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:56:53,914 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@48f133f8'}
+15 Apr 2025 05:56:53,942 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ani,0754367,3,1'}
+15 Apr 2025 05:56:53,943 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ani,0754367,3,1
+15 Apr 2025 05:56:53,944 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ani,0754367,3,1'}
+15 Apr 2025 05:56:53,945 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ani,0754367,3,1
+15 Apr 2025 05:56:53,945 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:56:53,947 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:56:53,948 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:56:53,948 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 05:56:53,948 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:56:53,949 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:53,950 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:53,950 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:56:54,960 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:54,960 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:54,960 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:56:55,011 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 05:56:55,978 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:55,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 05:56:55,979 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 05:57:00,387 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 05:57:00,390 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:57:00,391 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:57:00,392 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:57:00,393 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:57:00,393 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 05:57:01,593 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='tapuc.delia'}
+15 Apr 2025 05:57:01,594 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 05:57:01,595 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 05:57:01,596 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 05:57:01,596 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 05:57:01,597 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 06:07:40,311 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 06:07:46,825 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 06:07:46,832 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@406ef171'}
+15 Apr 2025 06:07:47,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 06:07:47,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 06:07:47,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 06:07:47,189 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 06:07:48,073 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:07:48,073 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:07:48,074 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 06:08:02,866 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@2f0eca68'}
+15 Apr 2025 06:08:02,873 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 06:08:02,874 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 06:08:02,874 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 06:08:18,649 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@3921f91e'}
+15 Apr 2025 06:08:18,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1]'}
+15 Apr 2025 06:08:18,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1]'}
+15 Apr 2025 06:08:18,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 06:08:35,400 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@494a2dab'}
+15 Apr 2025 06:08:35,406 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 06:08:35,407 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 68 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+15 Apr 2025 06:08:35,407 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 06:08:40,163 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@60ac6a97'}
+15 Apr 2025 06:08:40,200 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='eu,23456787654,3,1'}
+15 Apr 2025 06:08:40,201 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made eu,23456787654,3,1
+15 Apr 2025 06:08:40,202 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 06:08:40,203 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 06:08:40,203 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 06:08:40,203 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 06:08:41,213 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:08:41,214 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:08:41,214 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 06:08:41,256 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 06:08:42,231 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1'}
+15 Apr 2025 06:08:42,232 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1'}
+15 Apr 2025 06:08:42,233 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 06:08:42,236 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 06:08:43,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1'}
+15 Apr 2025 06:08:43,248 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1'}
+15 Apr 2025 06:08:43,249 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 06:08:58,535 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 06:09:06,333 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 06:09:06,339 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@2453c688'}
+15 Apr 2025 06:09:06,346 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='lupu.antoneta'}
+15 Apr 2025 06:09:06,347 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='lupu.antoneta'}
+15 Apr 2025 06:09:06,347 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 06:09:06,507 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 06:09:07,356 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:09:07,356 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 65 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:09:07,357 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 06:09:27,224 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@262e8893'}
+15 Apr 2025 06:09:27,243 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='antoneta,2345678,2,1'}
+15 Apr 2025 06:09:27,244 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made antoneta,2345678,2,1
+15 Apr 2025 06:09:27,245 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 06:09:27,245 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='antoneta,2345678,2,1'}
+15 Apr 2025 06:09:27,246 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made antoneta,2345678,2,1
+15 Apr 2025 06:09:27,246 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 06:09:27,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 06:09:27,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:27,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 06:09:27,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 06:09:27,247 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:27,248 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 06:09:27,249 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 06:09:28,260 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:09:28,261 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:09:28,261 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:28,262 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 06:09:28,263 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:28,263 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 06:09:28,317 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 06:09:29,277 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:29,278 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1'}
+15 Apr 2025 06:09:29,278 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 06:09:38,277 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 06:09:38,280 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 06:09:38,281 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 06:09:38,283 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 06:09:38,283 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 06:09:38,283 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 06:09:41,782 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='lupu.antoneta'}
+15 Apr 2025 06:09:41,785 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 06:09:41,786 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 06:09:41,787 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 06:09:41,787 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 06:09:41,788 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 06:11:21,096 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 06:11:28,881 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 06:11:28,893 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@575fb62'}
+15 Apr 2025 06:11:29,088 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 06:11:29,089 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 06:11:29,089 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 06:11:29,238 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 06:11:30,120 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:11:30,120 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 06:11:30,120 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 06:11:35,278 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 06:11:35,282 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 06:11:35,282 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 06:11:35,284 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 06:11:35,285 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 06:11:35,285 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 16:30:02,459 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 16:30:09,930 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 16:30:09,945 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@2741add5'}
+15 Apr 2025 16:30:10,191 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='toda.ema'}
+15 Apr 2025 16:30:10,191 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+15 Apr 2025 16:30:10,192 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 16:30:10,414 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:30:11,316 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:30:11,316 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:30:11,317 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:30:26,297 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 16:30:33,036 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 16:30:33,048 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@5b8a3145'}
+15 Apr 2025 16:30:33,064 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='tapuc.delia'}
+15 Apr 2025 16:30:33,065 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='tapuc.delia'}
+15 Apr 2025 16:30:33,065 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 16:30:33,381 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:30:34,089 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:30:34,090 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:30:34,091 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:30:55,610 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@17a5d825'}
+15 Apr 2025 16:30:55,617 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1]'}
+15 Apr 2025 16:30:55,618 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 63 1]'}
+15 Apr 2025 16:30:55,618 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 185 searchTripsByObjectiveAndTime - Got trips
+15 Apr 2025 16:31:15,339 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@ab61f3a'}
+15 Apr 2025 16:31:15,431 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ela,3456543,3,1'}
+15 Apr 2025 16:31:15,432 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ela,3456543,3,1
+15 Apr 2025 16:31:15,433 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ela,3456543,3,1'}
+15 Apr 2025 16:31:15,433 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ela,3456543,3,1
+15 Apr 2025 16:31:15,433 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:31:15,434 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:31:15,434 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:31:15,434 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:31:15,436 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:15,443 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:15,444 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:15,446 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:16,442 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:16,442 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:16,442 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:31:16,526 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:17,455 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:17,457 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:17,457 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:17,459 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:18,632 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:18,633 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 60 1'}
+15 Apr 2025 16:31:18,633 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:32,993 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@1a4665cb'}
+15 Apr 2025 16:31:33,024 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ela,3456543,3,1'}
+15 Apr 2025 16:31:33,025 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ela,3456543,3,1
+15 Apr 2025 16:31:33,025 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ela,3456543,3,1'}
+15 Apr 2025 16:31:33,026 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ela,3456543,3,1
+15 Apr 2025 16:31:33,026 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:33,026 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:31:33,028 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:31:33,028 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:31:33,028 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:31:33,032 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:33,033 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:33,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:34,036 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:34,037 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 95 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:34,037 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:31:34,061 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:35,059 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:35,059 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:35,060 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:35,061 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:31:36,072 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:36,074 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1'}
+15 Apr 2025 16:31:36,075 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:57,321 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@5e06549'}
+15 Apr 2025 16:31:57,388 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,3'}
+15 Apr 2025 16:31:57,389 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,3'}
+15 Apr 2025 16:31:57,390 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,3
+15 Apr 2025 16:31:57,390 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,3
+15 Apr 2025 16:31:57,390 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:31:57,391 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:31:57,392 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='3'}
+15 Apr 2025 16:31:57,392 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:31:57,392 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:31:57,395 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3'}
+15 Apr 2025 16:31:57,395 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3'}
+15 Apr 2025 16:31:57,396 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:31:58,402 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:58,403 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 78 4]'}
+15 Apr 2025 16:31:58,403 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:31:58,483 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='3'}
+15 Apr 2025 16:31:59,431 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3'}
+15 Apr 2025 16:31:59,431 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3'}
+15 Apr 2025 16:31:59,432 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:05,318 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@6f21ced5'}
+15 Apr 2025 16:32:05,395 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,4'}
+15 Apr 2025 16:32:05,395 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,4
+15 Apr 2025 16:32:05,396 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:32:05,399 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,4'}
+15 Apr 2025 16:32:05,397 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:32:05,399 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,4
+15 Apr 2025 16:32:05,403 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:32:05,405 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:32:05,409 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='4'}
+15 Apr 2025 16:32:05,416 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4'}
+15 Apr 2025 16:32:05,416 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4'}
+15 Apr 2025 16:32:05,417 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:06,401 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:06,403 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 57 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:06,403 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:32:06,434 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='4'}
+15 Apr 2025 16:32:07,419 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4'}
+15 Apr 2025 16:32:07,430 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4'}
+15 Apr 2025 16:32:07,431 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:14,229 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@5e6f0adc'}
+15 Apr 2025 16:32:14,295 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,1'}
+15 Apr 2025 16:32:14,295 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,1
+15 Apr 2025 16:32:14,298 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:32:14,299 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:32:14,299 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:32:14,300 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:32:14,300 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='Ale,45676543,4,1'}
+15 Apr 2025 16:32:14,302 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ale,45676543,4,1
+15 Apr 2025 16:32:14,303 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:32:14,306 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:14,307 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:14,308 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:14,309 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:32:15,310 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:15,312 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:15,312 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:32:15,342 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='1'}
+15 Apr 2025 16:32:15,346 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:15,353 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:15,354 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:16,346 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:16,347 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1'}
+15 Apr 2025 16:32:16,348 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:32:19,490 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='toda.ema'}
+15 Apr 2025 16:32:19,492 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:32:19,494 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:32:19,497 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 16:32:19,498 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 16:32:19,544 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 16:32:27,083 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 16:32:27,084 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@59cb37c1'}
+15 Apr 2025 16:32:27,091 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='toda.ema'}
+15 Apr 2025 16:32:27,093 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+15 Apr 2025 16:32:27,093 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 16:32:44,588 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='toda.ema'}
+15 Apr 2025 16:32:44,591 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:32:44,592 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:32:44,593 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 16:32:44,594 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 16:32:44,594 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 16:32:47,958 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+15 Apr 2025 16:32:57,088 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 16:32:57,103 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@568fc4f'}
+15 Apr 2025 16:32:57,116 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 16:32:57,117 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 16:32:57,118 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 16:32:57,400 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:32:58,156 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:58,156 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 74 4]'}
+15 Apr 2025 16:32:58,157 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:33:17,127 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@61873477'}
+15 Apr 2025 16:33:17,191 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='eu,345678,1,4'}
+15 Apr 2025 16:33:17,192 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made eu,345678,1,4
+15 Apr 2025 16:33:17,195 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='4'}
+15 Apr 2025 16:33:17,197 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='RESERVATION_MADE', data='eu,345678,1,4'}
+15 Apr 2025 16:33:17,197 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made eu,345678,1,4
+15 Apr 2025 16:33:17,199 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:33:17,200 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:33:17,200 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4'}
+15 Apr 2025 16:33:17,201 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 217 makeReservation - Reservation made
+15 Apr 2025 16:33:17,201 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4'}
+15 Apr 2025 16:33:17,202 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:33:17,202 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+15 Apr 2025 16:33:18,199 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+15 Apr 2025 16:33:18,201 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+15 Apr 2025 16:33:18,201 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 168 getAllTrips - Got trips
+15 Apr 2025 16:33:18,271 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='4'}
+15 Apr 2025 16:33:19,214 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4'}
+15 Apr 2025 16:33:19,216 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4'}
+15 Apr 2025 16:33:19,217 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 200 getTripById - Found trip
+15 Apr 2025 16:33:22,695 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 16:33:22,696 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:33:22,698 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:33:22,700 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 16:33:22,700 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 16:33:22,700 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 16:33:30,462 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+15 Apr 2025 16:33:30,463 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='[Ljava.lang.String;@300bee91'}
+15 Apr 2025 16:33:30,471 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='trifan.ale'}
+15 Apr 2025 16:33:30,473 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+15 Apr 2025 16:33:30,473 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 131 login - Logged in
+15 Apr 2025 16:34:00,468 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+15 Apr 2025 16:34:00,470 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:34:00,471 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:34:00,471 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 16:34:00,471 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 16:34:00,472 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+15 Apr 2025 16:34:13,943 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='tapuc.delia'}
+15 Apr 2025 16:34:13,945 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 226 run - response received Response{type='OK', data='null'}
+15 Apr 2025 16:34:13,946 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+15 Apr 2025 16:34:13,951 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+15 Apr 2025 16:34:13,952 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 154 logout - Logged out
+15 Apr 2025 16:34:13,952 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 238 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:13:28,268 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+29 Apr 2025 00:13:36,120 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:13:36,127 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='trifan.ale'}
+29 Apr 2025 00:13:36,333 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:13:36,334 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:13:36,334 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:13:36,499 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:13:37,372 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:13:37,373 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:13:37,373 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:14:06,481 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@5327ceb9'}
+29 Apr 2025 00:14:06,486 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+29 Apr 2025 00:14:06,487 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 65 2]'}
+29 Apr 2025 00:14:06,487 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 184 searchTripsByObjectiveAndTime - Got trips
+29 Apr 2025 00:14:24,119 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@1b47835d'}
+29 Apr 2025 00:14:24,145 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Antoneta,34567765,3,2'}
+29 Apr 2025 00:14:24,146 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Antoneta,34567765,3,2
+29 Apr 2025 00:14:24,147 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:14:24,147 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:14:24,147 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 216 makeReservation - Reservation made
+29 Apr 2025 00:14:24,148 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:14:25,153 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:14:25,153 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:14:25,154 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:14:25,205 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='2'}
+29 Apr 2025 00:14:26,166 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2'}
+29 Apr 2025 00:14:26,167 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2'}
+29 Apr 2025 00:14:26,168 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:14:26,169 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='2'}
+29 Apr 2025 00:14:27,179 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2'}
+29 Apr 2025 00:14:27,180 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2'}
+29 Apr 2025 00:14:27,180 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:14:40,878 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+29 Apr 2025 00:14:48,571 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:14:48,577 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='trifan.ale'}
+29 Apr 2025 00:14:48,582 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='ERROR', data='User already logged in.'}
+29 Apr 2025 00:14:48,582 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='ERROR', data='User already logged in.'}
+29 Apr 2025 00:14:48,582 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 135 login - Error logging inUser already logged in.
+29 Apr 2025 00:14:48,583 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:14:48,588 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:14:55,557 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:14:55,558 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='toda.ema'}
+29 Apr 2025 00:14:55,566 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='toda.ema'}
+29 Apr 2025 00:14:55,567 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+29 Apr 2025 00:14:55,568 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:14:55,711 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:14:56,581 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:14:56,582 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 62 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:14:56,582 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:15:26,832 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@4ae5d182'}
+29 Apr 2025 00:15:26,853 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Ileana,3456765,3,2'}
+29 Apr 2025 00:15:26,854 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ileana,3456765,3,2
+29 Apr 2025 00:15:26,855 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='2'}
+29 Apr 2025 00:15:26,856 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Ileana,3456765,3,2'}
+29 Apr 2025 00:15:26,856 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Ileana,3456765,3,2
+29 Apr 2025 00:15:26,857 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:15:26,857 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:26,857 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:15:26,857 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:26,857 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 216 makeReservation - Reservation made
+29 Apr 2025 00:15:26,858 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:15:26,858 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:15:26,858 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='2'}
+29 Apr 2025 00:15:27,864 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:27,865 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:27,865 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:15:27,869 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:15:27,870 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:15:27,871 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:15:27,897 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='2'}
+29 Apr 2025 00:15:28,889 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:28,890 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2'}
+29 Apr 2025 00:15:28,890 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:15:33,029 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+29 Apr 2025 00:15:33,032 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:15:33,032 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:15:33,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:15:33,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 153 logout - Logged out
+29 Apr 2025 00:15:33,034 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:15:42,186 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:15:42,187 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='tapuc.delia'}
+29 Apr 2025 00:15:42,190 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='tapuc.delia'}
+29 Apr 2025 00:15:42,191 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='tapuc.delia'}
+29 Apr 2025 00:15:42,191 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:15:46,928 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='tapuc.delia'}
+29 Apr 2025 00:15:46,930 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:15:46,931 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:15:46,931 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:15:46,932 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 153 logout - Logged out
+29 Apr 2025 00:15:46,932 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:22:10,355 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+29 Apr 2025 00:22:19,981 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:22:19,989 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='trifan.ale'}
+29 Apr 2025 00:22:20,196 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:22:20,196 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:22:20,196 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:22:20,357 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:22:21,222 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:22:21,223 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4]'}
+29 Apr 2025 00:22:21,223 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:24:28,326 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+29 Apr 2025 00:24:37,183 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:24:37,190 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='trifan.ale'}
+29 Apr 2025 00:24:37,401 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:24:37,402 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:24:37,402 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:24:37,551 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:24:38,447 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:24:38,447 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:24:38,448 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:25:10,454 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS_BY_DATE', data='[Ljava.lang.String;@4cad3f68'}
+29 Apr 2025 00:25:10,460 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS_BY_DATE', data='[Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:25:10,461 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS_BY_DATE', data='[Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:25:10,461 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 184 searchTripsByObjectiveAndTime - Got trips
+29 Apr 2025 00:25:33,944 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 41 <init> - Creating proxy
+29 Apr 2025 00:25:39,887 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:25:39,893 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='toda.ema'}
+29 Apr 2025 00:25:39,899 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='toda.ema'}
+29 Apr 2025 00:25:39,900 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='toda.ema'}
+29 Apr 2025 00:25:39,900 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:25:40,070 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:25:40,929 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:25:40,929 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 117 5]'}
+29 Apr 2025 00:25:40,930 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:25:57,394 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@2d7e4fc2'}
+29 Apr 2025 00:25:57,480 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Denisa,23456765,3,5'}
+29 Apr 2025 00:25:57,480 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Denisa,23456765,3,5
+29 Apr 2025 00:25:57,482 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Denisa,23456765,3,5'}
+29 Apr 2025 00:25:57,482 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Denisa,23456765,3,5
+29 Apr 2025 00:25:57,483 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:25:57,483 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='5'}
+29 Apr 2025 00:25:57,484 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:25:57,484 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 216 makeReservation - Reservation made
+29 Apr 2025 00:25:57,484 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:25:57,487 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:25:57,487 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:25:57,488 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:25:58,498 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:25:58,499 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:25:58,499 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:25:58,547 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='5'}
+29 Apr 2025 00:25:59,513 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:25:59,513 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:25:59,513 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:25:59,514 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='5'}
+29 Apr 2025 00:26:00,523 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:26:00,523 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5'}
+29 Apr 2025 00:26:00,524 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:26:03,408 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+29 Apr 2025 00:26:03,413 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:26:03,413 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:26:03,414 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:26:03,415 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 153 logout - Logged out
+29 Apr 2025 00:26:03,415 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:26:09,429 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:26:09,430 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='trifan.ale'}
+29 Apr 2025 00:26:09,435 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:26:09,436 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='trifan.ale'}
+29 Apr 2025 00:26:09,436 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:26:09,494 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:26:10,447 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:26:10,447 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:26:10,447 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:26:13,147 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGOUT', data='trifan.ale'}
+29 Apr 2025 00:26:13,152 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:26:13,152 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:26:13,153 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:26:13,153 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:26:13,154 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 153 logout - Logged out
+29 Apr 2025 00:26:17,977 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:26:17,978 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='toda.ema'}
+29 Apr 2025 00:26:17,986 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='ERROR', data='User already logged in.'}
+29 Apr 2025 00:26:17,987 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='ERROR', data='User already logged in.'}
+29 Apr 2025 00:26:17,987 ERROR ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 135 login - Error logging inUser already logged in.
+29 Apr 2025 00:26:17,987 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 69 closeConnection - Closed connection
+29 Apr 2025 00:26:17,988 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 237 run - Socket closed: java.net.SocketException: Socket closed
+29 Apr 2025 00:26:25,887 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 55 initializeConnection - Connection initialized
+29 Apr 2025 00:26:25,888 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='LOGIN', data='tapuc.delia'}
+29 Apr 2025 00:26:25,891 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='tapuc.delia'}
+29 Apr 2025 00:26:25,892 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='tapuc.delia'}
+29 Apr 2025 00:26:25,892 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 130 login - Logged in
+29 Apr 2025 00:26:25,952 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:26:26,919 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:26:26,920 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 91 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:26:26,920 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:27:01,632 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='MAKE_RESERVATION', data='[Ljava.lang.Object;@51002720'}
+29 Apr 2025 00:27:01,655 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Marta,234567,2,3'}
+29 Apr 2025 00:27:01,655 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Marta,234567,2,3
+29 Apr 2025 00:27:01,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='RESERVATION_MADE', data='Marta,234567,2,3'}
+29 Apr 2025 00:27:01,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 108 handleUpdate - Reservation made Marta,234567,2,3
+29 Apr 2025 00:27:01,656 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='OK', data='null'}
+29 Apr 2025 00:27:01,658 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='OK', data='null'}
+29 Apr 2025 00:27:01,658 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 216 makeReservation - Reservation made
+29 Apr 2025 00:27:01,658 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='GET_ALL_TRIPS', data='null'}
+29 Apr 2025 00:27:01,658 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='3'}
+29 Apr 2025 00:27:01,662 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3'}
+29 Apr 2025 00:27:01,662 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3'}
+29 Apr 2025 00:27:01,662 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip
+29 Apr 2025 00:27:02,673 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:27:02,673 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='GET_ALL_TRIPS', data='[Castelul Banffy TransCluj 2025-03-18T11:30 80.0 53 1, Castelul Banffy Transport1 2025-03-18T13:30 75.0 59 2, Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3, Castelul Sturza TransIasi 2025-04-18T16:30 100.0 73 4, Cetatea Neamtului Flozampet 2025-05-06T10:30 20.0 114 5]'}
+29 Apr 2025 00:27:02,673 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 167 getAllTrips - Got trips
+29 Apr 2025 00:27:02,732 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 79 sendRequest - Request sent: Request{type='FIND_TRIP', data='3'}
+29 Apr 2025 00:27:03,686 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy$ReaderThread 225 run - response received Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3'}
+29 Apr 2025 00:27:03,686 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 90 readResponse - Response received: Response{type='FIND_TRIP', data='Castelul Ruginoasa TransNeamt 2025-04-18T13:30 120.0 89 3'}
+29 Apr 2025 00:27:03,686 INFO  ro.mpp2025.network.rpcprotocol.ServicesRpcProxy 199 getTripById - Found trip

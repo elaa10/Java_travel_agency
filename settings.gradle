@@ -1,0 +1,10 @@
+rootProject.name = 'Agentie_turism_transport'
+include 'Domain'
+include 'Services'
+include 'Persistance'
+include 'Networking'
+include 'Server'
+include 'ClientFX'
+include 'RestServices'
+include 'ReactApp'
+
